@@ -1,0 +1,11 @@
+{
+  "name": "news-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:api": "npm --prefix api run dev",
+    "dev:web": "npm --prefix web run dev",
+    "ingest": "python pipeline/main.py",
+    "install:all": "npm --prefix api install && npm --prefix web install"
+  }
+}
