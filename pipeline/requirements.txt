@@ -3,3 +3,4 @@ python-dateutil==2.9.0.post0
 python-dotenv==1.0.1
 supabase==2.10.0
 trafilatura==1.12.2
+lxml_html_clean==0.4.2
